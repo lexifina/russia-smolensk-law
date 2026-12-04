@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:17:37Z",
+ "generated": "2026-12-04T06:18:03Z",
  "latest": {
   "pravo-smolensk|russia/smolensk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2230,
     "source_in_scope": 2230
    },
-   "check_id": "ru-pravo-smolensk-20261203T055554Z",
+   "check_id": "ru-pravo-smolensk-20261204T055741Z",
    "commits": null,
    "corpus": "russia/smolensk/acts",
    "error": null,
-   "finished": "2026-12-03T05:56:44Z",
+   "finished": "2026-12-04T05:58:31Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region67: 2230 law-type documents listed (every page read); 2230 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2230 law-type documents in block region67; newest published 2026-11-26",
    "source": "pravo-smolensk",
-   "started": "2026-12-03T05:55:54Z",
+   "started": "2026-12-04T05:57:41Z",
    "unexplained": 0,
    "update": {
     "parts": []
