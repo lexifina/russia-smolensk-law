@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:10:35Z",
+ "generated": "2026-12-12T15:10:20Z",
  "latest": {
   "pravo-smolensk|russia/smolensk/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-smolensk-20261211T150545Z",
+   "check_id": "ru-pravo-smolensk-20261212T150530Z",
    "commits": null,
    "corpus": "russia/smolensk/acts",
    "error": "RuntimeError: russia-smolensk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:46Z",
+   "finished": "2026-12-12T15:05:31Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-smolensk",
-   "started": "2026-12-11T15:05:45Z",
+   "started": "2026-12-12T15:05:30Z",
    "unexplained": 0,
    "verify": null
   }
