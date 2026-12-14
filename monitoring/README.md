@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Smolensk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:05 UTC, Smolensk Oblast: Official Internet Portal of Legal Information (region67): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:06 UTC, Smolensk Oblast: Official Internet Portal of Legal Information (region67): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:06](checks/2026-12.md#ru-pravo-smolensk-20261214t150647z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:07](checks/2026-12.md#ru-pravo-smolensk-20261214t140701z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:06](checks/2026-12.md#ru-pravo-smolensk-20261214t130616z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:07](checks/2026-12.md#ru-pravo-smolensk-20261214t120705z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:06](checks/2026-12.md#ru-pravo-smolensk-20261214t110616z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:35](checks/2026-12.md#ru-pravo-smolensk-20261214t103538z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:05](checks/2026-12.md#ru-pravo-smolensk-20261214t090553z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:05](checks/2026-12.md#ru-pravo-smolensk-20261214t080548z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:17](checks/2026-12.md#ru-pravo-smolensk-20261214t051758z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:05](checks/2026-12.md#ru-pravo-smolensk-20261213t150553z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:06](checks/2026-12.md#ru-pravo-smolensk-20261213t140609z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:05](checks/2026-12.md#ru-pravo-smolensk-20261213t130557z) | pravo-smolensk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
